@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Espace The Good Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #021859;
+      --terracotta: #f25430;
+      --blueice: #7bbdff;
+      --white: #ffffff;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+    .wrap { max-width: 560px; }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #ffb79e;
+      margin-bottom: 1.25rem;
+    }
+    h1 {
+      font-family: 'Poppins', 'Inter', sans-serif;
+      font-weight: 800;
+      font-size: clamp(32px, 7vw, 52px);
+      line-height: 1.1;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+    }
+    .bar {
+      width: 64px;
+      height: 4px;
+      background: var(--terracotta);
+      border-radius: 2px;
+      margin: 1.75rem auto;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.75);
+    }
+    footer {
+      margin-top: 2.5rem;
+      font-size: 13px;
+      color: rgba(255,255,255,0.45);
+    }
+    footer a { color: var(--blueice); text-decoration: none; }
+    footer a:hover { color: var(--white); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="eyebrow">The Good Web</div>
+    <h1>Votre espace<br>arrive bientôt</h1>
+    <div class="bar"></div>
+    <p>Cette page est en cours de préparation. Elle sera très prochainement remplacée par votre espace The Good Web.</p>
+    <footer>
+      40 rue Paradis, 13001 Marseille · <a href="https://thegoodweb.eu" target="_blank" rel="noopener">thegoodweb.eu</a>
+    </footer>
+  </main>
+</body>
+</html>
